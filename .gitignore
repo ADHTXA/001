@@ -1,0 +1,13 @@
+# 虚拟环境
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+
+# 环境变量与隐私文件
+.env
